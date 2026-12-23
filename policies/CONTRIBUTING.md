@@ -202,7 +202,7 @@ additional sets of rules.
     - This one is obvious. If you do not know the language your PR is in, which means you used AI to write it in its entirety, you cannot review the code, and thus your submission is not compliant with the [Acceptable AI Use Policy](#acceptable-ai-use-policy).
 
 - The PR you are requesting your vouch for **must NOT** be AI written
-    - What this means is that the code for your first contribution may NOT be AI generated. Note that AI use in other ways as outlined by the [Acceptable AI Use Policy](#acceptable-ai-use-policy) are still allowed. This is a one time carve-out for first time contributors as this allows us to filter vibe coders, AI sloppers, and low quality PR authors more effectively.
+    - What this means is that the code for your first contribution may NOT be AI generated. Note that AI use in other ways as outlined by the [Acceptable AI Use Policy](#acceptable-ai-use-policy) is still allowed. This is a one time carve-out for first time contributors as this allows us to filter vibe coders, AI sloppers, and low quality PR authors more effectively.
 
 
 ## Maintaining Your Vouch

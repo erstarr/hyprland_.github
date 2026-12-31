@@ -41,7 +41,20 @@
 
 ## Discussions
 
-<!-- TODO: in the sync btw repos stuff, make an exclusion marker thing where are btw keyWord <====> keyWord are to be excluded since only hyprland repo does the discussion -> bug report thing-->
+- Full adherence to the Code of [Conduct](#code-of-conduct).
+
+- Full adherence to the [Acceptable AI Use Policy](#acceptable-ai-use-policy).
+
+
+## Issues
+
+
+<!-- TODO: in the sync btw repos stuff, make an exclusion marker thing where are btw keyWord <====> keyWord are to be excluded since only hyprland repo does the discussion -> bug report thing
+
+    keep this issues block since it's a general template and all, but change the body to tell the ppl that you can't open issues so don't bother trying
+
+-->
+
 
 - Full adherence to the Code of [Conduct](#code-of-conduct).
 

@@ -1,3 +1,32 @@
+
+# Contents
+
+- [Requirements](#requirements)
+  - [PR](#pr)
+  - [Discussions](#discussions)
+- [Acceptable AI Use Policy](#acceptable-ai-use-policy)
+  - [Disclose it](#disclose-it)
+  - [Keep your AI on the leash](#keep-your-ai-on-the-leash)
+  - [Be responsible](#be-responsible)
+  - [Competency is non-negotiable](#competency-is-non-negotiable)
+  - [Penalties and punishments](#penalties-and-punishments)
+- [Code of Conduct](#code-of-conduct)
+  - [Goal](#goal)
+  - [Standards](#standards)
+  - [Enforcement](#enforcement)
+    - [Reporting incidents](#reporting-incidents)
+  - [Enforcement Strategy](#enforcement-strategy)
+    - [Correction/Edit](#correctionedit)
+    - [Warning/Deletion](#warningdeletion)
+    - [Mute](#mute)
+    - [Ban](#ban)
+  - [Scope](#scope)
+- [Vouch](#vouch)
+  - [Getting Your Vouch](#getting-your-vouch)
+    - [Requirements](#requirements-1)
+  - [Maintaining Your Vouch](#maintaining-your-vouch)
+
+
 # Requirements 
 
 ## PR

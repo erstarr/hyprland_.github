@@ -8,6 +8,8 @@
 
 - The PR text body format is not optional. Please do not delete it and write your own, as it helps us streamline the review process.
 
+- Do not include AI as a co-author or an assisted-by block in your PR. We have an explicit header for AI disclosure in the PR body where you are expected to disclose in exhaustive detail your AI use, so use that instead.
+
 ## Discussions
 
 <!-- TODO: in the sync btw repos stuff, make an exclusion marker thing where are btw keyWord <====> keyWord are to be excluded since only hyprland repo does the discussion -> bug report thing-->

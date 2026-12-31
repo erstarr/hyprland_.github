@@ -101,9 +101,9 @@ If you don't even know the programming language "your" code is written in and/or
 
 It is non-negotiable to understand what you are adding/changing with your PR. This understanding must belong to YOU, and must not come from an LLM.
 
-We assume the author properly understands their the design and implementation of their submission and is fully capable of answering questions and explaining every decision in their PR, the logic, the structure, the trade-offs, without any AI assistance.
+We assume the author properly understands the design and implementation of their submission and is fully capable of answering questions and explaining every decision in their PR, the logic, the structure, the trade-offs, without any AI assistance.
 
-(Note that this doesn't mean your submission has to be perfect. Errors are not a problem, as long as you can explain the though process behind them and they didn't come directly from the AI)
+(Note that this doesn't mean your submission has to be perfect. Errors are not a problem, as long as you can explain the thought process behind them and they didn't come directly from the AI)
 
 The following do not constitute understanding:
 
